@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Alert</title>
+</head>
+<body>
+    <style>
+        h1 {
+            padding: 24px;
+            margin: 0;
+        }
+        section {
+            padding-inline: 24px;
+        }
+        .btn-container {
+            margin-bottom: 16px;
+        }
+        button {
+            padding: 1rem;
+            background-color: #e3e3e3;
+            color: #000;
+            border: none;
+            border-radius: 8px;
+            margin-right: 8px;
+            cursor: pointer;
+        }
+    </style>
+
+    <h1>Aplicación de alertas</h1>
+
+    <section class="btn-container">
+        <button id="show-success">Mostrar Success</button>
+        <button id="show-info">Mostrar Info</button>
+        <button id="show-warning">Mostrar Warning</button>
+        <button id="show-error">Mostrar Error</button>
+    </section>
+    <section>
+
+        <app-alert type="success" message="Guardado correctamente"></app-alert>
+        <app-alert type="info" message="Nueva información disponible"></app-alert>
+        <app-alert type="warning" message="Atención: revisa los datos"></app-alert>
+        <app-alert type="error" message="Error al guardar"></app-alert>
+    </section>
+
+    <script>
+        const successAlert = document.querySelector('app-alert[type="success"]');
+        const infoAlert = document.querySelector('app-alert[type="info"]');
+        const warningAlert = document.querySelector('app-alert[type="warning"]');
+        const errorAlert = document.querySelector('app-alert[type="error"]');
+
+        document.getElementById('show-success').addEventListener('click', () => {
+            successAlert.setAttribute('open', '');
+        });
+
+        document.getElementById('show-info').addEventListener('click', () => {
+            infoAlert.setAttribute('open', '');
+        });
+
+        document.getElementById('show-warning').addEventListener('click', () => {
+            warningAlert.setAttribute('open', '');
+        });
+
+        document.getElementById('show-error').addEventListener('click', () => {
+            errorAlert.setAttribute('open', '');
+        });
+    </script>
+    <script type="module" src="app-alert.js"></script>
+</body>
+</html>

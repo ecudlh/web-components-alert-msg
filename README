@@ -1,0 +1,5 @@
+# App Alert
+Importa el componente en tu HTML con `<script type="module" src="app-alert.js"></script>`.  
+Usa `<app-alert type="success|info|warning|error" message="Texto" [open]></app-alert>`.  
+El atributo `open` controla la visibilidad; el botón × cierra la alerta y dispara `alert-close`.  
+Se puede abrir dinámicamente agregando `open` vía JS o con botones en la interfaz.
